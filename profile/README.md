@@ -11,3 +11,9 @@ SNOMED CT is the world's most comprehensive clinical terminology, used by clinic
 - 🌐 Website: [www.snomed.org](https://www.snomed.org)
 - 🍿 Document library: [docs.snomed.org](https://docs.snomed.org)
 - 💬 Community: Join [SNOMED Forums](https://forums.snomed.org)
+
+---
+
+## 🔐 Security Policy
+
+For more information on how to report vulnerabilities and our policy, please see the [SNOMED International security policy](SECURITY.md)
