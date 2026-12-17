@@ -6,9 +6,9 @@ SNOMED International takes the security of our software seriously. We appreciate
 
 **Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
 
-Instead, please use GitHub's private vulnerability reporting feature for this repository:
+Instead, please use GitHub's private vulnerability reporting feature for the relevant repository:
 
-1. Go to the **Security** tab of this repository.
+1. Go to the **Security** tab of the relevant repository.
 2. Click **Report a vulnerability**.
 3. Fill in as much detail as you can — affected version(s), steps to reproduce, potential impact, and any proof-of-concept code.
 
@@ -37,7 +37,7 @@ What we **can** offer is credit: with your permission, we will publicly acknowle
 
 ## Scope
 
-This policy covers vulnerabilities in code maintained in this repository. Vulnerabilities in third-party dependencies should ideally be reported upstream to the relevant project directly, but we're happy to be a relay if you're unsure where to send it — please still use private reporting rather than a public issue.
+This policy covers vulnerabilities in code maintained in the relevant repository. Vulnerabilities in third-party dependencies should ideally be reported upstream to the relevant project directly, but we're happy to be a relay if you're unsure where to send it — please still use private reporting rather than a public issue.
 
 ## Out of Scope/Prohibited Testing
 
